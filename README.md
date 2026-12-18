@@ -52,6 +52,13 @@
 
 - **Hệ điều hành**: Windows 10 hoặc Windows 11 (x64).
 - **Quyền hạn**: Ứng dụng tự động yêu cầu chạy với quyền **Administrator** (`runas`) khi khởi động để thực thi các tác vụ hệ thống.
+- **.NET Runtime (khi chạy bản build phụ thuộc framework)**: Cần cài [.NET 8.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0).
+- **Nếu máy chưa có .NET 8.0**:
+  - **Cách 1 (Khuyên dùng)**: Sử dụng bản đóng gói **Self-Contained** (ví dụ trong thư mục `publish/Windows-x64-SelfContained/`), đã tích hợp sẵn .NET Runtime nên chạy trực tiếp không cần cài đặt thêm.
+  - **Cách 2**: Cài nhanh .NET 8.0 Desktop Runtime qua `winget` hoặc từ trang chủ Microsoft:
+    ```powershell
+    winget install Microsoft.DotNet.DesktopRuntime.8
+    ```
 - **Môi trường phát triển (khi build từ mã nguồn)**: [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (Windows Desktop).
 
 ---
@@ -85,6 +92,9 @@ dotnet run
 # Build bản Release
 dotnet build -c Release
 
-# Đóng gói publish
+# Đóng gói publish (phụ thuộc .NET 8.0 trên máy đích)
 dotnet publish -c Release
+
+# Đóng gói Self-Contained (chạy trên máy chưa cài .NET 8.0)
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 ```
