@@ -1,2 +1,0 @@
-e:\TienIchCaiWinAdminLTE\publish\Windows-x64-SettingsUI\TienIchCaiWinAdminLTE.pdb
-e:\TienIchCaiWinAdminLTE\publish\Windows-x64-SettingsUI\TienIchCaiWinAdminLTE.exe

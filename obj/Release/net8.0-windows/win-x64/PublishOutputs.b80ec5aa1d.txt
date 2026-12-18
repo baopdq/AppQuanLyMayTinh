@@ -1,2 +1,0 @@
-G:\TienIchCaiWinAdminLTE\publish\Windows-x64-SelfContained\TienIchCaiWinAdminLTE.pdb
-G:\TienIchCaiWinAdminLTE\publish\Windows-x64-SelfContained\TienIchCaiWinAdminLTE.exe
