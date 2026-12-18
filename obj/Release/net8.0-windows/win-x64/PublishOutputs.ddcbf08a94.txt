@@ -1,0 +1,2 @@
+E:\TienIchCaiWinAdminLTE\bin\Release\net8.0-windows\win-x64\publish\TienIchCaiWinAdminLTE.pdb
+E:\TienIchCaiWinAdminLTE\bin\Release\net8.0-windows\win-x64\publish\TienIchCaiWinAdminLTE.exe
